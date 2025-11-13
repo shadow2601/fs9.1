@@ -1,0 +1,14 @@
+
+{
+  "name": "react-docker-multistage",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "scripts": {
+    "start": "echo 'Dev server disabled in minimal demo'",
+    "build": "echo '<!DOCTYPE html><div id=\\"root\\">React App</div>' > build/index.html"
+  }
+}
